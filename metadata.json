@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Smart Stock Manager - Hệ thống quản lý kho thông minh",
+  "description": "Ứng dụng quản lý kho hiện đại hỗ trợ xuất/nhập hàng loạt, phân tích tồn kho thông minh và tích hợp AI để kiểm tra dữ liệu.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
